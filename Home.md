@@ -7,6 +7,7 @@ A telepítés két részből áll maga a böngészőkiegészítő telepítéséb
 Adblock Plus telepítéséhez kattints az általad használt böngészőre: [Chrome](https://chrome.google.com/webstore/detail/adblock-plus/cfhdojbkjhnklbpkdaibdccddilifddb), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/).
 
 Szűrőlista hozzáadása:
+
 Atomatikus:
 * Kattints a következő linkre [TinyURL](http://preview.tinyurl.com/alternativenewsblocker) majd a "Proceed to this site" hivatkozásra. Ez automatikusan megnyitja a szűrők beállítását, importálja a beállításokat, neked már csak az "+add" gombbal kell véglegesítened.
 
