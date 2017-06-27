@@ -10,4 +10,5 @@ Lista hozzáadása az Adblock Plus-hoz:
 
 Egyéni oldalak hozzáadása a listához:
 A lista alapján egyéni szabályokat hozhatsz létre az "Add your own filters" fülön.
-pl: `##a[href*="tudnodkell.info"]`
+pl:
+ `##a[href*="tudnodkell.info"]`
