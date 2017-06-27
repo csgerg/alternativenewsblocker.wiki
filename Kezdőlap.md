@@ -16,6 +16,6 @@ Adblock Plus telepítéséhez kattints az általad használt böngészőre:
 * [Chrome](https://chrome.google.com/webstore/detail/adblock-plus/cfhdojbkjhnklbpkdaibdccddilifddb)
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/adblock-plus/).
 
-## Szűrőlista hozzáadása ABP:
+## Szűrőlista hozzáadása ABP-hoz:
 * Kattints a következő linkre [TinyURL](http://preview.tinyurl.com/alternativenewsblocker) majd a "Proceed to this site" hivatkozásra. Ez automatikusan megnyitja az ABP szűrők beállítását, majd importálja a listát AlternativeNewsBlocker néven
 * A "+add" gombbal kell véglegesítened a beállításokat
